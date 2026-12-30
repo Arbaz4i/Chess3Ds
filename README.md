@@ -133,6 +133,15 @@ npm run lint
 - Sound effects and animations.
 - Responsive mobile experience.
 
+##SS
+## 📸 Screenshots
+
+![Loading Screen](screenshots/loading-screen.jpg)
+
+![Chess Gameplay](screenshots/chess-gameplay.jpg)
+
+![3D Chess Environment](screenshots/chess-environment.jpg)
+
 ## 👨‍💻 Developer
 
 **Arbaz4i**
